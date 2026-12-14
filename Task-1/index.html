@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about" >About</a></li>            
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#interests">Interests</a></li>                
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+        </div>
+    </nav>
+
+    <section id="home" class="intro">
+        <div class="intro-content">
+            <h1 class="intro-title">Hi, I'm Aadithyan</h1>
+            <p class="intro-bio">
+                Building clean, structured web pages with semantic HTML and CSS while exploring graphics, product design, and technical projects at IIT Kharagpur.
+            </p>
+            <div class="link-container">
+            <a href="#projects" class="btn-one">View Projects</a>
+            <a href="#contact" class="btn-two">Contact Me</a>
+            </div>
+        </div>
+        <figure class="intro-frame">
+            <img src="./assets/pic1.png" id="intro-pic">
+        </figure>
+
+    </section>
+
+    <section id="about">
+        <h2 class="sub-heading">About & Skills</h2>
+        <div class="about-skills" id="about-skills">
+            <div class="about-me">
+                <h3>About me</h3>
+                <p id="about-content">
+                    I am an undergraduate at IIT Kharagpur, 
+                    working on frontend fundamentals, visual design, and club projects
+                     across web development, graphics, and engineering.
+                </p>
+            </div>
+            <div id="skills">
+                <h3>Skills</h3>
+                <ul>
+                    <li class="skill-pill">HTML</li>
+                    <li class="skill-pill">CSS</li>
+                    <li class="skill-pill">Python</li>
+                    <li class="skill-pill">SQL</li>
+                </ul>
+            </div>
+            <div id="tools">
+                <h3>Tools</h3>
+                <ul>
+                    <li>Git & GitHub</li>
+                    <li>VS Code</li>
+                    <li>Microsoft Excel</li>
+                    <li>Python</li>
+                </ul>
+            </div>
+            
+            <div id="interests" class="interests">
+                <h3>Interests</h3>
+                <ul>
+                    <li>Web development</li>
+                    <li>Product Design</li>
+                    <li>Robotics</li>
+                </ul>
+            </div>
+        </div>
+        <!-- <p id="scroll">scroll >></p> -->
+
+    <section id="projects">
+        <h2 class="sub-heading">Projects</h2>
+
+        <div class="projects-container">
+            <article class="project-card">
+            <h3>Calculator</h3>
+            <img src="./assets/calc-pic.png" alt="image of Calculator" class="project-pic">
+            <p>
+                Short description of what this project builds, what you practiced, and how it adapts across screen sizes.
+            </p>
+            <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+            <a href="https://github.com/aadithyan16/web_dev_projects/tree/main/Calculator" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub Repo →
+            </a>
+            </article>
+
+            <article class="project-card">
+            <h3>Counter</h3>
+            <img src="./assets/count-pic.png" alt="image of counter" class="project-pic">
+            <p>
+                Short description of your second project, highlighting a layout pattern, component, or visual detail you worked on.
+            </p>
+            <ul class="project-tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+
+            </ul>
+            <a href="https://github.com/aadithyan16/web_dev_projects/tree/main/Counter" target="_blank" rel="noopener noreferrer" class="project-link">
+                GitHub Repo →
+            </a>
+            </article>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <h2>Get in Touch</h2>
+            <p>
+            Feel free to reach out!
+            </p>
+
+            <div class="contact-links">
+            <a href="mailto:aadithyan1601@gmail.com" class="contact-pill">Email Me</a>
+            <a href="https://github.com/aadithyan16" target="_blank" rel="noopener noreferrer" class="contact-pill">GitHub</a>
+            <a href="https://www.linkedin.com/in/aadithyan-selvamani-130821424" target="_blank" rel="noopener noreferrer" class="contact-pill">LinkedIn</a>
+            </div>
+
+        <p class="copyright">© 2026 Aadithyan. Built with HTML &amp; CSS.</p>
+        </div>
+    </footer>
+</body>
+</html>
